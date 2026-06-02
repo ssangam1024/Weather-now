@@ -1,0 +1,9 @@
+.result{
+    width: 300px;
+    margin: 20px auto;
+    text-align: center;
+    background-color: rgb(222, 237, 247);
+    border-radius: 20px;
+    border: 2px solid rgb(225, 230, 233);
+    padding: 20px;
+}
